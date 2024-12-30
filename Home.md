@@ -1,1 +1,1 @@
-Welcome to the command-line-assistant wiki!
+Welcome to the Command Line Assistant wiki!
